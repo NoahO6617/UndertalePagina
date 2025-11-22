@@ -1,0 +1,61 @@
+.hero {
+    background: linear-gradient(135deg, #4a306d 0%, #6a4c93 100%);
+    color: white;
+    padding: 6rem 0;
+    text-align: center;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+  }
+  
+  .heroTitle {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    font-weight: bold;
+  }
+  
+  .heroSubtitle {
+    font-size: 1.3rem;
+    max-width: 600px;
+    margin: 0 auto;
+    opacity: 0.9;
+    line-height: 1.6;
+  }
+  
+  .latestPosts {
+    padding: 4rem 0;
+  }
+  
+  .sectionTitle {
+    color: #4a306d;
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+  }
+  
+  .postsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+  }
+  
+  @media (max-width: 768px) {
+    .hero {
+      padding: 4rem 0;
+    }
+    
+    .heroTitle {
+      font-size: 2.5rem;
+    }
+    
+    .heroSubtitle {
+      font-size: 1.1rem;
+    }
+    
+    .postsGrid {
+      grid-template-columns: 1fr;
+    }
+  }

@@ -1,0 +1,91 @@
+.postPage {
+    padding: 2rem 0 4rem;
+  }
+  
+  .container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 1rem;
+  }
+  
+  .postHeader {
+    text-align: center;
+    margin-bottom: 3rem;
+    padding-bottom: 2rem;
+    border-bottom: 2px solid #feca57;
+  }
+  
+  .postTitle {
+    color: #4a306d;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+  }
+  
+  .postMeta {
+    margin-bottom: 1.5rem;
+  }
+  
+  .postDate {
+    color: #ff6b6b;
+    font-size: 1.1rem;
+    font-weight: bold;
+  }
+  
+  .postExcerpt {
+    color: #666;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  .postContent {
+    line-height: 1.8;
+    color: #333;
+  }
+  
+  .postContent h2 {
+    color: #ff6b6b;
+    margin: 3rem 0 1.5rem 0;
+    font-size: 1.8rem;
+    border-bottom: 2px solid #feca57;
+    padding-bottom: 0.5rem;
+  }
+  
+  .postContent h3 {
+    color: #4a306d;
+    margin: 2rem 0 1rem 0;
+    font-size: 1.4rem;
+  }
+  
+  .postContent p {
+    margin-bottom: 1.5rem;
+  }
+  
+  .postContent ul {
+    margin-bottom: 1.5rem;
+    padding-left: 2rem;
+  }
+  
+  .postContent li {
+    margin-bottom: 0.5rem;
+  }
+  
+  .postContent strong {
+    color: #4a306d;
+  }
+  
+  @media (max-width: 768px) {
+    .postTitle {
+      font-size: 2rem;
+    }
+    
+    .postContent h2 {
+      font-size: 1.5rem;
+    }
+    
+    .postContent h3 {
+      font-size: 1.2rem;
+    }
+  }
